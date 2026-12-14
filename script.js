@@ -11,7 +11,7 @@ function fermerMenu() {
     menuOuvert = false;
 }
 function modifierMenu() {
-    if (menuOuvert === false) {
+    if (menuOuvert == false) {
         menu.innerHTML =
             '<a href="#presentation">Présentation</a>' +
             '<a href="#competences">Compétences</a>' +
@@ -30,7 +30,7 @@ function modifierMenu() {
     }
 }
 function modifierProjet1() {
-    if (projet1Ouvert === false) {
+    if (projet1Ouvert == false) {
         projet1.innerHTML =
             "Création d’un Portfolio contenant les informations de notre CV." +
             "<br><br>" +
@@ -46,7 +46,7 @@ function modifierProjet1() {
     }
 }
 function modifierProjet2() {
-    if (projet2Ouvert === false) {
+    if (projet2Ouvert == false) {
         projet2.innerHTML =
             "Création d’une application/jeu en rapport aux choses apprises en TD." +
             "<br><br>" +
