@@ -3,6 +3,7 @@
 <meta charset="UTF-8">
 <title>Projet Développement Web</title>
  <link rel="stylesheet" href="style.css">
+ <script src="script.js"></script>
 </head>
 <body>
 <button id="bouton-menu" type="button">&#9776;</button>
@@ -101,14 +102,5 @@ de ma licence.
 </div>
 </section>
 </main>
-<script>
-const bouton = document.getElementById("bouton-menu")
-const menu = document.getElementById("menu")
-const liens = menu.getElementsByTagName("a")
-bouton.addEventListener("click", function() { menu.classList.toggle("ouvert") })
-for (let i = 0; i < liens.length; i++) {
-    liens[i].addEventListener("click", function() { menu.classList.remove("ouvert") })
-}
-</script>
 </body>
 </html>
