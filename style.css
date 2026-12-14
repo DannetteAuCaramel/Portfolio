@@ -1,25 +1,121 @@
 
-body{background-color:#2f3235;color:white;font-family:Arial,sans-serif;margin:0;padding:20px}
-header{text-align:center;margin-top:40px}
-section{margin-top:40px}
-.plus{font-family:'Alice',serif;font-weight:bold;display:inline-block;border-bottom:3px solid #c9a7ff}
-.presentation{display:flex;gap:20px}
-.texte{flex:3}
-.loisirs{flex:1}
-.diplome{border:2px solid white;border-radius:30px;padding:15px 25px;margin-top:15px}
-.diplome h3{display:inline-block;border-bottom:1px solid white;margin:0 0 10px 0}
-.diplome p{margin:4px 0}
-li img{margin-left:10px}
-.blocs{display:flex;gap:15px;margin-top:15px}
-.carte{flex:1;height:180px;perspective:800px}
-.carte-interieur{position:relative;width:100%;height:100%;transition:transform 0.8s;transform-style:preserve-3d}
-.carte:hover .carte-interieur{transform:rotateY(180deg)}
-.carte:active .carte-interieur{transform:rotateY(180deg)}
-.face{position:absolute;width:100%;height:100%;box-sizing:border-box;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;border:2px solid white;border-radius:30px;background-color:#3d4146;backface-visibility:hidden}
-.arriere{transform:rotateY(180deg)}
-.contacts{display:flex;flex-wrap:wrap;gap:10px;margin-top:15px}
-.mini-bloc{display:flex;align-items:center;gap:8px;border:2px solid white;border-radius:30px;padding:8px 14px;color:white}
-#bouton-menu{position:fixed;top:15px;right:15px;width:45px;height:45px;font-size:28px;background-color:white;color:black;border:1px solid black;border-radius:5px;z-index:10}
-#menu{position:fixed;top:68px;right:15px;display:flex;flex-direction:column;gap:12px;padding:15px;background-color:black;border-radius:5px;z-index:10;transform:scaleY(0);transform-origin:top;transition:transform 0.3s}
-#menu.ouvert{transform:scaleY(1)}
-#menu a{color:white}
+body {
+    background-color: #2f3235;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-top: 40px;
+}
+
+section {
+    margin-top: 40px;
+}
+
+.plus {
+    font-family: 'Alice', serif;
+    font-weight: bold;
+    display: inline-block;
+    border-bottom: 3px solid #c9a7ff;
+}
+
+.presentation {
+    display: flex;
+    gap: 20px;
+}
+
+.texte {
+    flex: 3;
+}
+
+.loisirs {
+    flex: 1;
+}
+
+.diplome {
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 15px 25px;
+    margin-top: 15px;
+}
+
+.diplome h3 {
+    display: inline-block;
+    border-bottom: 1px solid white;
+    margin: 0 0 10px 0;
+}
+
+.diplome p {
+    margin: 4px 0;
+}
+
+li img {
+    margin-left: 10px;
+}
+
+.blocs {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.carte {
+    flex: 1;
+    height: 180px;
+    text-align: center;
+    padding: 10px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background-color: #3d4146;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.contacts {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.mini-bloc {
+    display: inline-block;
+    border: 2px solid white;
+    border-radius: 30px;
+    padding: 8px 14px;
+    color: white;
+}
+
+#bouton-menu {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    width: 45px;
+    height: 45px;
+    font-size: 28px;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+#menu {
+    position: fixed;
+    top: 68px;
+    right: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+    background-color: black;
+    border-radius: 5px;
+}
+
+#menu a {
+    color: white;
+}
